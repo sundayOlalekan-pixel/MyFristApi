@@ -1,0 +1,21 @@
+{
+    "$schema": "https://json.schemastore.org/package.json",
+    "dependencies": {
+        "express": "^5.3.0"
+    },
+    "name": "myfristapi",
+    "version": "1.0.0",
+    "description": "",
+    "main": "app.js",
+    "scripts": {
+        "dev": "nodemon app.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "devDependencies": {
+        "nodemon": "^3.1.14"
+    }
+}
