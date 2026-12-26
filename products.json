@@ -63,5 +63,70 @@
     "Durability": "Reusable",
     "Functionality": "Water Storage",
     "Safety": "BPA-Free"
+  },
+  {
+    "id": 6,
+    "Name": "Apple iPhone 15",
+    "Price": 1200000,
+    "Packaging": "Apple Retail Box",
+    "Quality": "Premium",
+    "Design": "Modern Sleek Design",
+    "Size": "6.1 inches",
+    "Colour": "Black",
+    "Durability": "Highly Durable",
+    "Functionality": "Smartphone and Photography",
+    "Safety": "Face ID Security"
+  },
+  {
+    "id": 7,
+    "Name": "Hisense Air Conditioner",
+    "Price": 850000,
+    "Packaging": "Protective Carton",
+    "Quality": "High Quality",
+    "Design": "Wall Mounted Design",
+    "Size": "1.5 HP",
+    "Colour": "White",
+    "Durability": "Long-lasting",
+    "Functionality": "Room Cooling",
+    "Safety": "Overload Protection"
+  },
+  {
+    "id": 8,
+    "Name": "Lenovo ThinkPad Laptop",
+    "Price": 950000,
+    "Packaging": "Laptop Box",
+    "Quality": "Premium",
+    "Design": "Professional Slim Design",
+    "Size": "14 inches",
+    "Colour": "Black",
+    "Durability": "Rugged and Durable",
+    "Functionality": "Programming and Office Work",
+    "Safety": "Fingerprint Security"
+  },
+  {
+    "id": 9,
+    "Name": "JBL Bluetooth Headphones",
+    "Price": 120000,
+    "Packaging": "Retail Box",
+    "Quality": "Excellent",
+    "Design": "Over-Ear Modern Design",
+    "Size": "Medium",
+    "Colour": "Black",
+    "Durability": "Durable",
+    "Functionality": "Wireless Audio and Music",
+    "Safety": "Volume Limiting Protection"
+  },
+  {
+    "id": 10,
+    "Name": "Philips Electric Blender",
+    "Price": 95000,
+    "Packaging": "Carton Box",
+    "Quality": "High Quality",
+    "Design": "Modern Kitchen Design",
+    "Size": "2 Litres",
+    "Colour": "White",
+    "Durability": "Long-lasting",
+    "Functionality": "Blending and Food Processing",
+    "Safety": "Overheat Protection"
   }
 ]
