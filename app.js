@@ -1,9 +1,26 @@
 const express = require('express');
+const fs = require("fs");
+const path = require("path");
 const app = express();
-
 app.use(express.json());
 
 const PORT = 3030;
+// JSON file storage
+const filePath = path.join(__dirname, "products.json");
+
+// Read all products from file
+function readProducts() {
+    const data = fs.readFileSync(filePath, "utf8");
+    return JSON.parse(data);
+}
+
+// Save all products to file
+function saveProducts(products) {
+    fs.writeFileSync(
+        filePath,
+        JSON.stringify(products, null, 2)
+    );
+}
 
 // Define product storage (in-memory).
 const products = [
@@ -75,6 +92,7 @@ app.post('/api/products', (req, res) => {
   };
 
   products.push(product);
+   saveProducts(products);
   res.status(201).json({
     message: 'Product created successfully',
     product
@@ -132,11 +150,10 @@ app.post('/api/products/:id', (req, res) => {
   });
 });
 
-
-          
-// Get all products.
+// Get all products
 app.get('/api/products', (req, res) => {
   res.json(products);
+  
 });
 
 app.get('/', (req, res) => {
@@ -146,6 +163,7 @@ app.get('/', (req, res) => {
 app.get('/api/data', (req, res) => {
   res.json({
     message: 'This is some sample data from the API.',
+   
     timestamp: new Date()
   });
 });
@@ -172,10 +190,11 @@ app.put('/api/products/:id', (req, res) => {
   }
 
   Object.assign(product, req.body, { id });
-
+      saveProducts(products);
   res.json({
     message: 'Product updated successfully',
     product
+    
   });
 });
 
@@ -189,7 +208,7 @@ app.delete('/api/products/:id', (req, res) => {
   }
 
   const deletedProduct = products.splice(index, 1);
-
+    saveProducts(products);
   res.json({
     message: 'Product deleted successfully',
     product: deletedProduct[0]
@@ -202,3 +221,5 @@ app.delete('/api/products/:id', (req, res) => {
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 });
+
+      

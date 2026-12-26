@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "Name": "HP Laptop",
+    "Price": 160000,
+    "Packaging": "Premium Laptop Box",
+    "Quality": "Excellent",
+    "Design": "Slim and Modern",
+    "Size": "15.6 inches",
+    "Colour": "Silver",
+    "Durability": "Long-lasting",
+    "Functionality": "Gaming and Office Work",
+    "Safety": "Overheat Protection"
+  },
+  {
+    "id": 2,
+    "Name": "Nike Sneakers",
+    "Price": 85000,
+    "Packaging": "Shoe Box",
+    "Quality": "High Quality",
+    "Design": "Sporty Design",
+    "Size": "Size 42",
+    "Colour": "White",
+    "Durability": "Strong",
+    "Functionality": "Walking and Sports",
+    "Safety": "Non-slip Sole"
+  },
+  {
+    "id": 3,
+    "Name": "Sony Bluetooth Speaker",
+    "Price": 65000,
+    "Packaging": "Retail Box",
+    "Quality": "Premium",
+    "Design": "Portable Modern Design",
+    "Size": "Medium",
+    "Colour": "Black",
+    "Durability": "Long-lasting",
+    "Functionality": "Wireless Audio",
+    "Safety": "Overheat Protection"
+  },
+  {
+    "id": 4,
+    "Name": "LG Refrigerator",
+    "Price": 850000,
+    "Packaging": "Protective Carton Box",
+    "Quality": "Premium",
+    "Design": "Modern Double Door",
+    "Size": "450 Litres",
+    "Colour": "Silver",
+    "Durability": "Long-lasting",
+    "Functionality": "Food Preservation and Cooling",
+    "Safety": "Energy and Electrical Protection"
+  },
+  {
+    "id": 5,
+    "Name": "Plastic Water Bottle",
+    "Price": 5000,
+    "Packaging": "Plastic Wrap",
+    "Quality": "Food Grade",
+    "Design": "Ergonomic Design",
+    "Size": "1 Litre",
+    "Colour": "Blue",
+    "Durability": "Reusable",
+    "Functionality": "Water Storage",
+    "Safety": "BPA-Free"
+  }
+]
